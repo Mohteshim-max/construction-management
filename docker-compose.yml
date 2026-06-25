@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+
+  app:
+    build: .
+    container_name: construction-app
+
+    ports:
+      - "5001:5000"
+
+    restart: always
